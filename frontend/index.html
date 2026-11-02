@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="es">
+<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>AulaGest | Mis actividades</title><link rel="stylesheet" href="styles.css"><script src="app.js" defer></script></head>
+<body>
+<header><div class="brand"><span class="brand-icon">✦</span><div><strong>AulaGest</strong><small>Organiza tu aprendizaje</small></div></div><button id="salir" class="ghost" hidden>Cerrar sesión</button></header>
+<main>
+<section id="acceso" class="auth-card">
+  <div class="eyebrow">PLATAFORMA ACADÉMICA</div><h1>Tu espacio para avanzar.</h1><p>Inicia sesión y administra tus actividades escolares desde un solo lugar.</p>
+  <form id="form-acceso"><label id="nombre-label" hidden>Nombre<input id="nombre" placeholder="Tu nombre" maxlength="80"></label><label>Correo electrónico<input type="email" id="email" placeholder="correo@ejemplo.com" required></label><label>Contraseña<input type="password" id="password" minlength="8" placeholder="Mínimo 8 caracteres" required></label><button id="enviar" type="submit">Iniciar sesión</button></form>
+  <button id="alternar" class="link" type="button">¿No tienes cuenta? Regístrate</button>
+</section>
+<section id="panel" hidden>
+  <div class="hero"><span class="eyebrow">PANEL PRINCIPAL</span><h1 id="saludo">Mis actividades</h1><p>Agrega, actualiza y organiza tus entregas.</p></div>
+  <div class="stats"><article><span>Registradas</span><strong id="total">0</strong></article><article><span>Pendientes</span><strong id="pendientes">0</strong></article><article><span>Completadas</span><strong id="terminadas">0</strong></article></div>
+  <section class="card"><h2 id="titulo-form">Nueva actividad</h2><form id="form-actividad"><label>Actividad<input id="titulo" maxlength="120" placeholder="Ej. Entregar proyecto" required minlength="3"></label><label>Materia<input id="materia" maxlength="80" placeholder="Ej. Desarrollo Full Stack" required></label><div class="buttons"><button type="submit" id="guardar">Guardar actividad</button><button type="button" class="ghost" id="cancelar" hidden>Cancelar edición</button></div></form></section>
+  <section class="card"><h2>Lista de actividades</h2><div id="lista" class="lista"></div><p id="sin-tareas">No hay actividades todavía.</p></section>
+</section>
+<p id="mensaje" role="status" aria-live="polite"></p>
+</main><footer>Proyecto de Desarrollo Full Stack · Node.js + Express + MongoDB</footer>
+</body></html>
